@@ -1,0 +1,1277 @@
+$ next dev
+▲ Next.js 16.2.5 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://100.95.2.62:3000
+✓ Ready in 310ms
+
+○ Compiling / ...
+⨯ ./node_modules/thread-stream/README.md
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/dir with spaces/test-package.zip
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/ts.test.ts
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/ts/to-file.ts
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/ts/transpile.sh
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/esm.test.mjs:4:1
+Module not found: Can't resolve 'desm'
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { pathToFileURL } [36mfrom[0m [32m'url'[0m
+  [90m6 |[0m [36mimport[0m { file } [36mfrom[0m [32m'./helper.js'[0m
+  [90m7 |[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/esm.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/esm.test.mjs:4:1
+Module not found: Can't resolve 'desm'
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { pathToFileURL } [36mfrom[0m [32m'url'[0m
+  [90m6 |[0m [36mimport[0m { file } [36mfrom[0m [32m'./helper.js'[0m
+  [90m7 |[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/esm.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/multibyte-chars.test.mjs:4:1
+Module not found: Can't resolve 'desm'
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { file } [36mfrom[0m [32m'./helper.js'[0m
+  [90m6 |[0m
+  [90m7 |[0m test([32m'break up utf8 multibyte (sync)'[0m, (t) => {
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/multibyte-chars.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/multibyte-chars.test.mjs:4:1
+Module not found: Can't resolve 'desm'
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { file } [36mfrom[0m [32m'./helper.js'[0m
+  [90m6 |[0m
+  [90m7 |[0m test([32m'break up utf8 multibyte (sync)'[0m, (t) => {
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/multibyte-chars.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/bench.js:3:15
+Module not found: Can't resolve 'fastbench'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m bench = require([32m'fastbench'[0m)
+  [90m  |[0m               [31m[1m^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m [33mSonicBoom[0m = require([32m'sonic-boom'[0m)
+  [90m5 |[0m [36mconst[0m [33mThreadStream[0m = require([32m'.'[0m)
+  [90m6 |[0m [36mconst[0m [33mConsole[0m = require([32m'console'[0m).[33mConsole[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/bench.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/commonjs-fallback.test.js:14:22
+Module not found: Can't resolve 'pino-elasticsearch'
+  [90m12 |[0m   t.plan([35m6[0m)
+  [90m13 |[0m
+[31m[1m>[0m [90m14 |[0m   [36mconst[0m modulePath = require.resolve([32m'pino-elasticsearch'[0m)
+  [90m   |[0m                      [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m   t.match(modulePath, [35m/.*\.zip.*/[0m)
+  [90m16 |[0m
+  [90m17 |[0m   [36mconst[0m stream = [36mnew[0m [33mThreadStream[0m({
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/commonjs-fallback.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/base.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { readFile } = require([32m'fs'[0m)
+  [90m6 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/base.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/bench.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m [33mThreadStream[0m = require([32m'..'[0m)
+  [90m6 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/bench.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/bundlers.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+  [90m6 |[0m [36mconst[0m [33mThreadStream[0m = require([32m'..'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/bundlers.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/commonjs-fallback.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { [33mMessageChannel[0m } = require([32m'worker_threads'[0m)
+  [90m6 |[0m [36mconst[0m { once } = require([32m'events'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/commonjs-fallback.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/end.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { readFile } = require([32m'fs'[0m)
+  [90m6 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/end.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/esm.test.mjs:1:1
+Module not found: Can't resolve 'tap'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { test } [36mfrom[0m [32m'tap'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+  [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/esm.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/esm.test.mjs:1:1
+Module not found: Can't resolve 'tap'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { test } [36mfrom[0m [32m'tap'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+  [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/esm.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/helper.js:7:11
+Module not found: Can't resolve 'tap'
+  [90m 5 |[0m [36mconst[0m { unlinkSync } = require([32m'fs'[0m)
+  [90m 6 |[0m [36mconst[0m why = require([32m'why-is-node-running'[0m)
+[31m[1m>[0m [90m 7 |[0m [36mconst[0m t = require([32m'tap'[0m)
+  [90m   |[0m           [31m[1m^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m
+  [90m 9 |[0m [36mconst[0m files = []
+  [90m10 |[0m [36mlet[0m count = [35m0[0m
+
+
+
+Import traces:
+  #1 [SSR]:
+    ./node_modules/thread-stream/test/helper.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+  #2 [SSR]:
+    ./node_modules/thread-stream/test/helper.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/multibyte-chars.test.mjs:1:1
+Module not found: Can't resolve 'tap'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { test } [36mfrom[0m [32m'tap'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+  [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/multibyte-chars.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/multibyte-chars.test.mjs:1:1
+Module not found: Can't resolve 'tap'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { test } [36mfrom[0m [32m'tap'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+  [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/multibyte-chars.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/string-limit-2.test.js:3:11
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m t = require([32m'tap'[0m)
+  [90m  |[0m           [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+  [90m6 |[0m [36mconst[0m { createReadStream } = require([32m'fs'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/string-limit-2.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/string-limit.test.js:3:11
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m t = require([32m'tap'[0m)
+  [90m  |[0m           [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+  [90m6 |[0m [36mconst[0m { stat } = require([32m'fs'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/string-limit.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/thread-management.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { fork } = require([32m'child_process'[0m)
+  [90m5 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m6 |[0m [36mconst[0m { readFile } = require([32m'fs'[0m).promises
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/thread-management.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/transpiled.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+  [90m6 |[0m [36mconst[0m [33mThreadStream[0m = require([32m'..'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/transpiled.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/indexes.js:3:14
+Module not found: Can't resolve 'tape'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m test = require([32m'tape'[0m)
+  [90m  |[0m              [31m[1m^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m indexes = require([32m'../lib/indexes'[0m)
+  [90m5 |[0m
+  [90m6 |[0m [36mfor[0m ([36mconst[0m index [36mof[0m [33mObject[0m.keys(indexes)) {
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/indexes.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/helper.js:6:13
+Module not found: Can't resolve 'why-is-node-running'
+  [90m4 |[0m [36mconst[0m { tmpdir } = require([32m'os'[0m)
+  [90m5 |[0m [36mconst[0m { unlinkSync } = require([32m'fs'[0m)
+[31m[1m>[0m [90m6 |[0m [36mconst[0m why = require([32m'why-is-node-running'[0m)
+  [90m  |[0m             [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mconst[0m t = require([32m'tap'[0m)
+  [90m8 |[0m
+  [90m9 |[0m [36mconst[0m files = []
+
+
+
+Import traces:
+  #1 [SSR]:
+    ./node_modules/thread-stream/test/helper.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+  #2 [SSR]:
+    ./node_modules/thread-stream/test/helper.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/README.md
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/dir with spaces/test-package.zip
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/ts.test.ts
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/ts/to-file.ts
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/ts/transpile.sh
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+⨯ ./node_modules/thread-stream/test/esm.test.mjs:4:1
+Module not found: Can't resolve 'desm'
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { pathToFileURL } [36mfrom[0m [32m'url'[0m
+  [90m6 |[0m [36mimport[0m { file } [36mfrom[0m [32m'./helper.js'[0m
+  [90m7 |[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/esm.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/multibyte-chars.test.mjs:4:1
+Module not found: Can't resolve 'desm'
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { file } [36mfrom[0m [32m'./helper.js'[0m
+  [90m6 |[0m
+  [90m7 |[0m test([32m'break up utf8 multibyte (sync)'[0m, (t) => {
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/multibyte-chars.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/bench.js:3:15
+Module not found: Can't resolve 'fastbench'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m bench = require([32m'fastbench'[0m)
+  [90m  |[0m               [31m[1m^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m [33mSonicBoom[0m = require([32m'sonic-boom'[0m)
+  [90m5 |[0m [36mconst[0m [33mThreadStream[0m = require([32m'.'[0m)
+  [90m6 |[0m [36mconst[0m [33mConsole[0m = require([32m'console'[0m).[33mConsole[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/bench.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/commonjs-fallback.test.js:14:22
+Module not found: Can't resolve 'pino-elasticsearch'
+  [90m12 |[0m   t.plan([35m6[0m)
+  [90m13 |[0m
+[31m[1m>[0m [90m14 |[0m   [36mconst[0m modulePath = require.resolve([32m'pino-elasticsearch'[0m)
+  [90m   |[0m                      [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m   t.match(modulePath, [35m/.*\.zip.*/[0m)
+  [90m16 |[0m
+  [90m17 |[0m   [36mconst[0m stream = [36mnew[0m [33mThreadStream[0m({
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/commonjs-fallback.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/base.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { readFile } = require([32m'fs'[0m)
+  [90m6 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/base.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/bench.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m [33mThreadStream[0m = require([32m'..'[0m)
+  [90m6 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/bench.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/bundlers.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+  [90m6 |[0m [36mconst[0m [33mThreadStream[0m = require([32m'..'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/bundlers.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/commonjs-fallback.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { [33mMessageChannel[0m } = require([32m'worker_threads'[0m)
+  [90m6 |[0m [36mconst[0m { once } = require([32m'events'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/commonjs-fallback.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/end.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { readFile } = require([32m'fs'[0m)
+  [90m6 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/end.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/esm.test.mjs:1:1
+Module not found: Can't resolve 'tap'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { test } [36mfrom[0m [32m'tap'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+  [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/esm.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/helper.js:7:11
+Module not found: Can't resolve 'tap'
+  [90m 5 |[0m [36mconst[0m { unlinkSync } = require([32m'fs'[0m)
+  [90m 6 |[0m [36mconst[0m why = require([32m'why-is-node-running'[0m)
+[31m[1m>[0m [90m 7 |[0m [36mconst[0m t = require([32m'tap'[0m)
+  [90m   |[0m           [31m[1m^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m
+  [90m 9 |[0m [36mconst[0m files = []
+  [90m10 |[0m [36mlet[0m count = [35m0[0m
+
+
+
+Import traces:
+  #1 [SSR]:
+    ./node_modules/thread-stream/test/helper.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+  #2 [SSR]:
+    ./node_modules/thread-stream/test/helper.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/multibyte-chars.test.mjs:1:1
+Module not found: Can't resolve 'tap'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { test } [36mfrom[0m [32m'tap'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m [36mimport[0m { readFile } [36mfrom[0m [32m'fs'[0m
+  [90m3 |[0m [36mimport[0m [33mThreadStream[0m [36mfrom[0m [32m'../index.js'[0m
+  [90m4 |[0m [36mimport[0m { join } [36mfrom[0m [32m'desm'[0m
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/multibyte-chars.test.mjs
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/string-limit-2.test.js:3:11
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m t = require([32m'tap'[0m)
+  [90m  |[0m           [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+  [90m6 |[0m [36mconst[0m { createReadStream } = require([32m'fs'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/string-limit-2.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/string-limit.test.js:3:11
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m t = require([32m'tap'[0m)
+  [90m  |[0m           [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+  [90m6 |[0m [36mconst[0m { stat } = require([32m'fs'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/string-limit.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/thread-management.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { fork } = require([32m'child_process'[0m)
+  [90m5 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m6 |[0m [36mconst[0m { readFile } = require([32m'fs'[0m).promises
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/thread-management.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/transpiled.test.js:3:18
+Module not found: Can't resolve 'tap'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m { test } = require([32m'tap'[0m)
+  [90m  |[0m                  [31m[1m^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m { join } = require([32m'path'[0m)
+  [90m5 |[0m [36mconst[0m { file } = require([32m'./helper'[0m)
+  [90m6 |[0m [36mconst[0m [33mThreadStream[0m = require([32m'..'[0m)
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/transpiled.test.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/indexes.js:3:14
+Module not found: Can't resolve 'tape'
+  [90m1 |[0m [32m'use strict'[0m
+  [90m2 |[0m
+[31m[1m>[0m [90m3 |[0m [36mconst[0m test = require([32m'tape'[0m)
+  [90m  |[0m              [31m[1m^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mconst[0m indexes = require([32m'../lib/indexes'[0m)
+  [90m5 |[0m
+  [90m6 |[0m [36mfor[0m ([36mconst[0m index [36mof[0m [33mObject[0m.keys(indexes)) {
+
+
+
+Import trace:
+  SSR:
+    ./node_modules/thread-stream/test/indexes.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/thread-stream/test/helper.js:6:13
+Module not found: Can't resolve 'why-is-node-running'
+  [90m4 |[0m [36mconst[0m { tmpdir } = require([32m'os'[0m)
+  [90m5 |[0m [36mconst[0m { unlinkSync } = require([32m'fs'[0m)
+[31m[1m>[0m [90m6 |[0m [36mconst[0m why = require([32m'why-is-node-running'[0m)
+  [90m  |[0m             [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mconst[0m t = require([32m'tap'[0m)
+  [90m8 |[0m
+  [90m9 |[0m [36mconst[0m files = []
+
+
+
+Import traces:
+  #1 [SSR]:
+    ./node_modules/thread-stream/test/helper.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+  #2 [SSR]:
+    ./node_modules/thread-stream/test/helper.js
+    ./node_modules/thread-stream/index.js
+    ./node_modules/pino/lib/transport.js
+    ./node_modules/pino/pino.js
+    ./node_modules/@walletconnect/logger/dist/index.es.js
+    ./node_modules/@walletconnect/sign-client/dist/index.es.js
+    ./node_modules/thirdweb/dist/esm/wallets/wallet-connect/receiver/index.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/screens/WalletConnectReceiverScreen.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js
+    ./node_modules/thirdweb/dist/esm/react/web/ui/ConnectWallet/ConnectButton.js
+    ./pages/index.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+○ Compiling /_error ...
+ GET / 500 in 11.9s (next.js: 11.8s, application-code: 83ms)
+[?25h
+error: script "dev" exited with code 255
