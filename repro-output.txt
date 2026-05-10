@@ -2,7 +2,7 @@ $ next dev
 ▲ Next.js 16.2.5 (Turbopack)
 - Local:         http://localhost:3000
 - Network:       http://100.95.2.62:3000
-✓ Ready in 310ms
+✓ Ready in 309ms
 
 ○ Compiling / ...
 ⨯ ./node_modules/thread-stream/README.md
@@ -1271,7 +1271,6 @@ Import traces:
 https://nextjs.org/docs/messages/module-not-found
 
 
-○ Compiling /_error ...
- GET / 500 in 11.9s (next.js: 11.8s, application-code: 83ms)
+ GET / 500 in 11.3s (next.js: 11.2s, application-code: 83ms)
 [?25h
 error: script "dev" exited with code 255
