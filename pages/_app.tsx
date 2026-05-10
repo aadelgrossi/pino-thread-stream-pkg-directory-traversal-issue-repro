@@ -1,20 +1,23 @@
 import type { AppProps } from "next/app";
 import { ThirdwebProvider } from "thirdweb/react";
 
-// The trigger: ThirdwebProvider pulls in @walletconnect/sign-client at SSR-compile
-// time, which transitively imports @walletconnect/logger → pino → thread-stream.
-// On Next.js 16.2.5 (Turbopack), the walker then enumerates the entire
-// thread-stream package directory, including test/*.test.mjs, bench.js,
-// eslint.config.js, and even non-JS files (.ts/.sh/.yml).
+// ThirdwebProvider alone is not the walker trigger - thirdweb declares
+// `"sideEffects": false`, so Turbopack tree-shakes the barrel and never
+// reaches the wallet-connect UI files when only the provider is used.
 //
-// This is a regression of https://github.com/vercel/next.js/issues/86099, which
-// was fixed in 16.1.0-canary.16 via #86375 / #86884.
+// The actual trigger requires three things together:
+//   1. transpilePackages: ["thirdweb"] in next.config.ts (forces thirdweb
+//      and its transitive deps into the SSR compile graph instead of
+//      being externalized via next's default serverExternalPackages list).
+//   2. ThirdwebProvider in _app.tsx (this file).
+//   3. A real usage of ConnectButton (or another import that touches
+//      thirdweb/dist/esm/react/web/ui/ConnectWallet/Details.js) on the
+//      page - see pages/index.tsx.
 //
-// Why not import pino directly?
-// Next.js auto-externalizes "pino" / "thread-stream" via its built-in
-// serverExternalPackages list, so a direct user-level import never enters the
-// SSR bundle and the walker doesn't fire. The bug requires a transitive
-// node_modules → node_modules import chain to reach thread-stream.
+// Once all three are in place, Next 16.2 Turbopack's package-directory
+// walker enumerates node_modules/thread-stream/'s test/bench/config files
+// (regression of vercel/next.js#86099). See README.md for the full
+// import trace.
 export default function App({ Component, pageProps }: AppProps) {
   return (
     <ThirdwebProvider>
