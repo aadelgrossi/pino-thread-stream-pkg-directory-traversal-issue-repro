@@ -7,9 +7,9 @@
   },
   "dependencies": {
     "next": "16.2.5",
-    "pino": "^9.5.0",
     "react": "^19.2.6",
-    "react-dom": "^19.2.6"
+    "react-dom": "^19.2.6",
+    "thirdweb": "5.119.4"
   },
   "devDependencies": {
     "@types/node": "^22",
